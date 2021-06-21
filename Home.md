@@ -9,6 +9,5 @@
 * JavaScript
 * React
 * Git + Github
-***
-Как сделать
+* Как сделать
 
