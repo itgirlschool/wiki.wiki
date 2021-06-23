@@ -6,8 +6,8 @@
 Разделы: 
 
 * [HTML + CSS](https://github.com/itgirlschool/wiki/wiki/HTML---CSS)
-* JavaScript
-* React
+* [JavaScript](https://github.com/itgirlschool/wiki/wiki/JavaScript)
+* [React](https://github.com/itgirlschool/wiki/wiki/React)
 * Git + Github
 * Как сделать
 
