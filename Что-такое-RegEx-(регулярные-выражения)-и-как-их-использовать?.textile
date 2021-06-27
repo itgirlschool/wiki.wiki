@@ -1,0 +1,154 @@
+*Регулярное выражение* _- это специальная текстовая строка, используемая для описания шаблона поиска._ Базовые знания, как создавать регулярные выражения, поможет вам не только в js коде непосредственно, но и для поиска и замены при написании кода в редакторе.
+Есть два способа создать регулярное выражение с помощью JavaScript:
+*  <pre><code>const regularExp = / def /;</code></pre>
+Здесь / def / - регулярное выражение.
+* <pre><code>const reguarExp = new RegExp(‘abc’);</code></pre>
+Пример использования в коде: <pre><code>const regex = new RegExp(/^a…s$/);
+console.log(regex.test(‘alias’)); // true</code></pre>
+В приведенном выше примере в первой строке задано регулярное выражение - /^a…s$/. Затем метод test() используется для проверки соответствия введеной строки шаблону (то есть регулярному выражению). 
+
+*Как обозначаются регулярные выражения?*
+Для указания регулярных выражений используются *метасимволы*. В приведенном выше примере (/^a…s$/) ^ и $ являются метасимволами.
+
+***
+*МетаСимволы*
+*Метасимволы* - это символы, которые интерпретируются особым образом механизмом RegEx. Вот список метасимволов: []. ^ $ * +? {} () \ | 
+# [] - Квадратные скобки:
+Квадратные скобки указывают набор символов, которые вы хотите сопоставить.
+!https://miro.medium.com/max/689/1*hjTr-J_vpZ0GUgrE-3Aj7A.png!
+В приведенном выше примере [abc] будет соответствовать, если строка, которую вы пытаетесь сопоставить, содержит любой элементов из a,b или c. Вы также можете указать диапазон символов, используя тире(-) внутри квадратных скобок. 
+[a-e] -это то же, что и [abcde]. 
+[1–4] -это то же, что и [1234]. 
+[0–39] -это то же, что и [01239]. 
+Вы можете дополнить (инвертировать) набор символов, используя символ вставки ^ в начале квадратной скобки. 
+[^abc] означает любой символ, кроме a, b или c. 
+[^ 0-9] означает любой нецифровой символ.
+
+2. . - Точка:
+ Точка соответствует любому одиночному символу (кроме новой строки «\n»).
+!https://miro.medium.com/max/685/1*oN9Vn3mnsSxJccojVi_7bA.png!
+3. ^ - Каретка: 
+Символ каретки ^ используется для проверки того, начинается ли строка с определенного символа.
+!https://miro.medium.com/max/499/1*jeg9paB9_5JALQdeKashbw.png!
+4. $ - Символ доллара: 
+Символ доллара $ используется для проверки того, заканчивается ли строка определенным символом.
+!https://miro.medium.com/max/468/1*_-Blpxx20bjJ1dPEbWrHCg.png!
+5. * - Звезда:
+Символ звездочки * соответствует нулю или более совпадений.
+https://miro.medium.com/max/575/1*zOTt6s0Z0bEyR-d0y4Tlig.png
+6. + - Плюс:
+Символ плюса + соответствует одному или нескольким совпадениям(=один или более).
+!https://miro.medium.com/max/688/1*W_P6Igb1FLokbsV_QybOCg.png!
+7.? -Вопросительный знак 
+Знак вопроса? соответствует нулю или одному оставленному образцу.
+8. {} - Скобки
+Рассмотрим этот код: {n, m}. Это означает, что ему осталось от n до m повторений выражения.
+!https://miro.medium.com/max/684/1*G-EEwaqb96lfvfsU5mcpCw.png!
+9. | - Вертикальная черта
+| используется для чередования.
+!https://miro.medium.com/max/790/1*28pBuAy9aELuE6HkkslwtA.png!
+Здесь a | b соответствует любой строке, содержащей либо a, либо b.
+10. () - Круглые скобки:
+() используются для группировки подвыражений. Например, (a|b|c)xz соответствует любой строке, которая соответствует либо a, либо b, либо c, за которой следует xz.
+!https://miro.medium.com/max/783/1*8fabB1dp6WezKYJOv_LxqA.png!
+11. \ - Обратная косая черта:
+ Обратная косая черта \ используется для избегания различных символов, включая все метасимволы. Например, \$a смотрит, содержит ли строка $, за которым следует символ. Здесь $ не интерпретируется механизмом RegEx особым образом. Если вы не уверены, имеет ли символ особое значение, вы можете поставить перед ним \. Это гарантирует, что символ не будет использоваться как спецсимвол RegEX.
+
+***
+
+*Флаги*
+Регулярные выражения могут иметь флаги, которые влияют на поиск.
+В JavaScript их всего шесть:
+* i
+С этим флагом поиск не зависит от регистра: нет разницы между A и a (см. пример ниже).
+* g
+С этим флагом поиск ищет все совпадения, без него – только первое.
+* m
+Многострочный режим (рассматривается в главе Многострочный режим якорей ^ $, флаг "m").
+* s
+Включает режим «dotall», при котором точка . может соответствовать символу перевода строки \n (рассматривается в главе Символьные классы).
+* u
+Включает полную поддержку юникода. Флаг разрешает корректную обработку суррогатных пар (подробнее об этом в главе Юникод: флаг "u" и класс \p{...}).
+* y
+Режим поиска на конкретной позиции в тексте (описан в главе Поиск на заданной позиции, флаг "y")
+
+***
+*Методы регулярных выражений с помощью JavaScript*
+Как упоминалось выше, вы можете использовать RegExp () или литерал регулярного выражения для создания RegEx в JavaScript. В JavaScript вы можете использовать регулярные выражения с методами RegExp (): test() и exec(). Есть также некоторые строковые методы, которые позволяют передавать RegEx в качестве параметра. Это: match(), replace(), search() и split().
+
+***
+*Примеры:*
+1. <pre><code>const string = ‘Find me’;
+const pattern = /me/;
+// search if the pattern is in string variable
+const result1 = string.search(pattern);
+console.log(result1); // 5
+// replace the character with another character
+const string1 = ‘Find me’;
+string1.replace(pattern, ‘found you’); // Find found you
+// splitting strings into array elements
+const regex1 = /[\s,]+/;
+const result2 = ‘Hello world! ‘.split(regex1);
+console.log(result2); // [“I”, “am”, “learning”, “JavaScript”, “RegEx”]
+// searching the phone number pattern
+const regex2 = /(\d{3})\D(\d{3})-(\d{4})/g;
+const result3 = regex2.exec(‘My phone number is: 555 123–4567.’);
+console.log(result3); // [“555 123–4567”, “555”, “123”, “4567”]</code></pre>
+
+2. <pre><code>const string = ‘Hello hello hello’;
+// performing a replacement
+const result1 = string.replace(/hello/, ‘world’);
+console.log(result1); // Hello world hello
+// performing global replacement
+const result2 = string.replace(/hello/g, ‘world’);
+console.log(result2); // Hello world world
+// performing case-insensitive replacement
+const result3 = string.replace(/hello/i, ‘world’);
+console.log(result3); // world hello hello
+// performing global case-insensitive replacement
+const result4 = string.replace(/hello/gi, ‘world’);
+console.log(result4); // world world world</code></pre>
+
+3. <pre><code>// program to validate the phone number
+function validatePhone(num) {
+// regex pattern for phone number
+const re = /^\(?([0–9]{3})\)?[-. ]?([0–9]{3})[-. ]?([0–9]{4})$/g;
+// check if the phone number is valid
+let result = num.match(re);
+if (result) {
+console.log(‘The number is valid.’);
+}
+else {
+let num = prompt(‘Enter number in XXX-XXX-XXXX format:’);
+validatePhone(num);
+}
+}
+// take input
+let number = prompt(‘Enter a number XXX-XXX-XXXX’);
+validatePhone(number);
+Output
+Enter a number XXX-XXX-XXXX: 2343223432
+Enter number in XXX-XXX-XXXX format: 234–322–3432
+The number is valid</code></pre>
+
+4. <pre><code>// program to validate the email address
+function validateEmail(email) {
+// regex pattern for email
+const re = /\S+@\S+\.\S+/g;
+// check if the email is valid
+let result = re.test(email);
+if (result) {
+console.log(‘The email is valid.’);
+}
+else {
+let newEmail = prompt(‘Enter a valid email:’);
+validateEmail(newEmail);
+}
+}
+// take input
+let email = prompt(‘Enter an email: ‘);
+validateEmail(email);
+Output
+Enter an email: hellohello
+Enter a valid email: learningJS@gmail.com
+The email is valid.</code></pre>
