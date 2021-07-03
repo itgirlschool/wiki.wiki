@@ -1,0 +1,1 @@
+[Замыкания](https://github.com/itgirlschool/wiki/wiki/Замыкания-в-JS)
