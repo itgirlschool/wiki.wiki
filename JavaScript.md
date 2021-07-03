@@ -7,3 +7,5 @@
 [Cross-Origin Resource Sharing (CORS)](https://github.com/itgirlschool/wiki/wiki/Cross-Origin-Resource-Sharing-(CORS))
 
 [Массивы и основные методы](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B0%D1%81%D1%81%D0%B8%D0%B2%D1%8B-%D0%B8-%D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D1%82%D0%BE%D0%B4%D1%8B)
+
+[Замыкания](https://github.com/itgirlschool/wiki/wiki/Замыкания-в-JS)
