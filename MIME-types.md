@@ -51,16 +51,16 @@ CSS документы, используемые для стилизации web
 * application/javascript
 * application/ecmascript
 * application/x-ecmascript :thumbsdown:
-* application/x-javascript 
+* application/x-javascript :thumbsdown:
 * text/javascript
 * text/ecmascript
-* text/javascript1.0 
-* text/javascript1.1 
-* text/javascript1.2 
-* text/javascript1.3 
-* text/javascript1.4 
-* text/javascript1.5 
-* text/jscript 
-* text/livescript 
-* text/x-ecmascript 
-* text/x-javascript 
+* text/javascript1.0 :thumbsdown:
+* text/javascript1.1 :thumbsdown:
+* text/javascript1.2 :thumbsdown:
+* text/javascript1.3 :thumbsdown:
+* text/javascript1.4 :thumbsdown:
+* text/javascript1.5 :thumbsdown:
+* text/jscript :thumbsdown:
+* text/livescript :thumbsdown:
+* text/x-ecmascript :thumbsdown:
+* text/x-javascript :thumbsdown:
