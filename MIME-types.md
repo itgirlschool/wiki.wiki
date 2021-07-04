@@ -50,7 +50,7 @@ CSS документы, используемые для стилизации web
 
 * application/javascript
 * application/ecmascript
-* application/x-ecmascript #U+1F63F
+* application/x-ecmascript :thumbsdown:
 * application/x-javascript 
 * text/javascript
 * text/ecmascript
