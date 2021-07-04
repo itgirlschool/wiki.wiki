@@ -8,4 +8,4 @@
 
 * [Тег `<details>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--details-)
 
-[Flexbox](https://github.com/itgirlschool/wiki/wiki/Flexbox)
+* [Flexbox](https://github.com/itgirlschool/wiki/wiki/Flexbox)
