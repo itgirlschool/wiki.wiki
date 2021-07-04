@@ -50,7 +50,7 @@ CSS документы, используемые для стилизации web
 
 * application/javascript
 * application/ecmascript
-* application/x-ecmascript 
+* application/x-ecmascript  
 * application/x-javascript 
 * text/javascript
 * text/ecmascript
