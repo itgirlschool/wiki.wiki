@@ -10,5 +10,5 @@
 * [React](https://github.com/itgirlschool/wiki/wiki/React)
 * Git + Github
 * Как сделать
-* [Позиционирование](https://github.com/itgirlschool/wiki/wiki/Позиционирование)
+
 
