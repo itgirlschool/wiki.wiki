@@ -11,4 +11,5 @@
 * [Flexbox](https://github.com/itgirlschool/wiki/wiki/Flexbox)
 
 * [Отступы между столбцами и строками в grid](https://github.com/itgirlschool/wiki/wiki/Отступы-между-столбцами-и-строками-в-grid)
-*[Позиционирование](https://github.com/itgirlschool/wiki/wiki/Позиционирование)
+
+* [Позиционирование](https://github.com/itgirlschool/wiki/wiki/Позиционирование)
