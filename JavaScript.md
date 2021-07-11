@@ -13,3 +13,5 @@
 [Замыкания](https://github.com/itgirlschool/wiki/wiki/Замыкания-в-JS)
 
 [Конструкция "switch"](https://github.com/itgirlschool/wiki/wiki/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-%22switch%22)
+
+[MIME types](https://github.com/itgirlschool/wiki/wiki/MIME-types)
