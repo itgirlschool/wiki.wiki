@@ -13,3 +13,5 @@
 * [Отступы между столбцами и строками в grid](https://github.com/itgirlschool/wiki/wiki/Отступы-между-столбцами-и-строками-в-grid)
 
 * [Позиционирование](https://github.com/itgirlschool/wiki/wiki/Позиционирование)
+
+* [Тег `<nav>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--nav-)
