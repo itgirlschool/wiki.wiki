@@ -15,3 +15,5 @@
 [Конструкция "switch"](https://github.com/itgirlschool/wiki/wiki/%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%86%D0%B8%D1%8F-%22switch%22)
 
 [MIME types](https://github.com/itgirlschool/wiki/wiki/MIME-types)
+
+[Обработка ошибок JS. try...catch](https://github.com/itgirlschool/wiki/wiki/%D0%9E%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BE%D1%88%D0%B8%D0%B1%D0%BE%D0%BA-JS,-%22try...catch%22)
