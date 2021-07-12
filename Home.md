@@ -9,6 +9,6 @@
 * [JavaScript](https://github.com/itgirlschool/wiki/wiki/JavaScript)
 * [React](https://github.com/itgirlschool/wiki/wiki/React)
 * Git + Github
-* Как сделать
+* [How to create] (https://github.com/itgirlschool/wiki/wiki/HowToCreate) Как сделать
 
 
