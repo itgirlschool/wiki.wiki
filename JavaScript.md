@@ -19,4 +19,4 @@
 [Обработка ошибок JS, "try...catch"
 ](https://github.com/itgirlschool/wiki/wiki/%D0%9E%D0%B1%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%BA%D0%B0-%D0%BE%D1%88%D0%B8%D0%B1%D0%BE%D0%BA-JS,-%22try...catch%22)
 
-[Имена переменных В JavaScript] (https://github.com/itgirlschool/wiki/wiki/%D0%98%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%92-JavaScript)
+[Имена переменных В JavaScript](https://github.com/itgirlschool/wiki/wiki/%D0%98%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%92-JavaScript)
