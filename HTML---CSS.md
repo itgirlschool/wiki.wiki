@@ -23,3 +23,4 @@
 * [Adaptive & Responsive Designs](https://github.com/itgirlschool/wiki/wiki/Adaptive-vs.-Responsive-Design)
 
 * [BOOTSTRAP-TIPS-AND-TRICKS](https://github.com/itgirlschool/wiki/wiki/BOOTSTRAP-TIPS-AND-TRICKS)
+* [БЭМ-Блок-Элемент-Модификатор](https://github.com/itgirlschool/wiki/wiki/БЭМ-Блок-Элемент-Модификатор)
