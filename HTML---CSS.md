@@ -24,4 +24,4 @@
 
 * [BOOTSTRAP-TIPS-AND-TRICKS](https://github.com/itgirlschool/wiki/wiki/BOOTSTRAP-TIPS-AND-TRICKS)
 * [БЭМ-Блок-Элемент-Модификатор](https://github.com/itgirlschool/wiki/wiki/БЭМ-Блок-Элемент-Модификатор)
-* [Теги <h1> - <h6>](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3%D0%B8---h1---h6-)
+* [Теги h1 - h6](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3%D0%B8---h1---h6-)
