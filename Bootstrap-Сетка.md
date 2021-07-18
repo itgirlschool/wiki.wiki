@@ -30,13 +30,13 @@
 
 В четвёртом бутстрапе имеются два вида обёрточных контейнеров: адаптивно-фиксированный и резиновый.
 Адаптивно-фиксированный контейнер предназначен для создания контейнера с постоянной шириной, которая будет оставаться постоянной только в пределах действия определённой контрольной точки. Т.е., например, на контрольной точке sm до действия контрольной точки md, он будет иметь одну фиксированную ширину, а на md до действия lg – другую фиксированную ширину. Единственная контрольная точка, на которой данный контейнер не будет иметь фиксированную ширину это breakpoint без обозначения. Здесь контейнер будет занимать 100% ширину.
-<div class="container">...</div>
+`<div class="container">...</div>`
 
 В горизонтальном направлении контейнер располагается по центру. Осуществляется это посредством установки ему CSS свойств margin-left: auto и margin-right: auto в файле «bootstrap.css».
 
 Второй вид контейнера – это резиновый. Он применяется тогда, когда вам необходимо создать полностью гибкий макет целой страницы или её части. Данный контейнер имеет на любых контрольных точках 100% ширину.
 
-<div class="container-fluid">...</div>  
+`<div class="container-fluid">...</div>`
 
 
 Ряды (.row)
@@ -47,7 +47,7 @@
 С точки зрения CSS Flexbox, ряд – это flex-контейнер, а адаптивные блоки – это flex-элементы.
 HTML-разметка ряда:
 
-<div class="row">...</div>  
+`<div class="row">...</div>` 
 
 
 Адаптивные блоки (.col)
@@ -64,12 +64,12 @@ HTML-разметка ряда:
 Размещать адаптивные блоки необходимо непосредственно в ряд. Т.е. у любого адаптивного блока в качестве родителя должен быть обязательно элемент .row.
 Например, рассмотрим, какую ширину будет иметь следующий адаптивный блок:
 
-<div class="row">
-    <!--Адаптивный блок Bootstrap-->
-    <div class="col-12 col-sm-9 col-md-7 col-lg-5 col-xl-3">
+`<div class="row">`
+    `<!--Адаптивный блок Bootstrap-->`
+    `<div class="col-12 col-sm-9 col-md-7 col-lg-5 col-xl-3">`
       ...
-    </div>
-</div>
+    `</div>`
+`</div>`
 Список, объясняющий какую ширину адаптивный блок, будет иметь на разных контрольных точках:
 
 класс col-12 будет задавать ширину, которую блок будет иметь по умолчанию; она будет равна 12 колонкам Bootstrap (т.е. 12/12*100%=100% от ширины ряда); эту ширину этот блок будет иметь начиная с xs;
@@ -81,21 +81,21 @@ HTML-разметка ряда:
 
 Примеры:
 
-Адаптивный блок <div class="col-12 col-sm-6 col-xl-3"> на устройствах md и lg будет иметь ширину, равную 6 колонкам Bootstrap: (12) -> sm(6) -> md -> lg -> xl(3).
+Адаптивный блок `<div class="col-12 col-sm-6 col-xl-3">` на устройствах md и lg будет иметь ширину, равную 6 колонкам Bootstrap: (12) -> sm(6) -> md -> lg -> xl(3).
 Адаптивный блок <div class="col-8 col-md-4"> на устройстве sm будет иметь ширину, равную 8 колонкам Bootstrap, а на устройствах lg и xl - ширину, равную 4 колонкам Bootstrap: (8) -> sm -> md(4) -> lg -> xl.
 Адаптивный блок <div class="col-6"> на всех устройствах будет иметь ширину, равную 6 колонкам Bootstrap: (6) -> sm -> md -> lg -> xl..
 
 **Расположение адаптивных блоков в ряду.**
 
 Адаптивные блоки в ряду по умолчанию располагаются горизонтальными линиями. В пределах горизонтальной линии адаптивные блоки выстраиваются последовательно слева направо. В одну горизонтальную линию могут поместиться адаптивные блоки с суммарным числом колонок не более 12. Адаптивные блоки, которые не помещаются в текущую линию переходят на следующую.
- <div class="container">
-  <div class="row">
-    <div class="col-6"> (1) </div>
-    <div class="col-6"> (2) </div>
-    <div class="col-12"> (3) </div>
-    <div class="col-8"> (4) </div>
-  </div>
-</div> 
+ `<div class="container">`
+  `<div class="row">`
+    `<div class="col-6"> (1) </div>`
+    `<div class="col-6"> (2) </div>`
+    `<div class="col-12"> (3) </div>`
+    `<div class="col-8"> (4) </div>`
+  `</div>`
+`</div>` 
 
 **Основной принцип верстки макета.**
 Основной принцип верстки макета веб-страницы на сетке Bootstrap 4 заключается во вкладывании одних адаптивных блоков в другие.
@@ -106,33 +106,33 @@ HTML-разметка ряда:
 
 Например, в имеющийся макет, а именно в адаптивный блок col-8 вложим ещё 2 блока:
 
-<div class="container">
-    <div class="row">
-        <div class=col-8>...</div>
-        <div class=col-4>...</div>
-    </div>    
-</div>
+`<div class="container">`
+    `<div class="row">`
+        `<div class=col-8>...</div>`
+        `<div class=col-4>...</div>`
+    `</div>`    
+`</div>`
  Для этого предварительно необходимо в блок col-8 положить ряд (контейнер для адаптивных блоков):
 
-<div class="container">
-    <div class="row">
-        <div class=col-8>
-            <div class="row">...</div>
-        <div class=col-4>...</div>
-    </div>    
-</div> 
+`<div class="container">`
+    `<div class="row">`
+        `<div class=col-8>`
+            `<div class="row">...</div>`
+        `<div class=col-4>...</div>`
+    `</div>`    
+`</div>` 
 После этого добавим 2 адаптивных блока в ряд:
 
-<div class="container">
-    <div class="row">
-        <div class=col-8>
-            <div class="row">
-                <div class=col-6>...</div>
-                <div class=col-6>...</div>
-            </div>
-        <div class=col-4>...</div>
-    </div>    
-</div> 
+`<div class="container">`
+    `<div class="row">`
+        `<div class=col-8>`
+            `<div class="row">`
+                `<div class=col-6>..</div>`
+                `<div class=col-6>...</div>`
+            `</div>`
+        `<div class=col-4>...</div>`
+    `</div>`    
+`</div>` 
 **Выравнивание адаптивных блоков.**
 Выравнивания адаптивных блоков в горизонтальном и вертикальном направлении осуществляется в Bootstrap 4 с помощью служебных flex-классов.
 
@@ -144,10 +144,10 @@ align-items-center (по центру);
 align-items-end (относительно конца).
 Например, выровняем все адаптивные блоки по центру линии ряда:
 
-<div class="row align-items-center">
-    <div class="col"> 1/2 </div>
-    <div class="col"> 2/2 </div>
-</div>
+`<div class="row align-items-center">`
+    `<div class="col"> 1/2 </div>`
+    `<div class="col"> 2/2 </div>`
+`</div>`
  По умолчанию адаптивные элементы занимают всю высоту линии ряда, в которой они расположены.
 
 Выравнивание какого-то определённого адаптивного блока по вертикали в пределах линии может осуществляться одним из следующих классов:
@@ -166,64 +166,64 @@ justify-content-around (равномерно, с учётом пространс
 justify-content-between (равномерно, с одинаковым пространством между адаптивными блоками).
 Например, распределим адаптивные блоки в горизонтальном направлении равномерно:
 
-<div class="row justify-content-around">
-    <div class="col-4"> (1) </div>
-    <div class="col-4"> (2) </div>
-</div> 
+`<div class="row justify-content-around">`
+    `<div class="col-4"> (1) </div>`
+    `<div class="col-4"> (2) </div>`
+`</div>` 
 
 Например, выравниваем адаптивный блок 2 по нижнему краю линии:
 
-<div class="row align-items-center">
-    <div class="col"> (1) </div>
-    <div class="col align-self-end"> (2) </div>
-</div> 
+`<div class="row align-items-center">`
+    `<div class="col"> (1) </div>`
+    `<div class="col align-self-end">` (2) `</div>`
+`</div>` 
 Пример адаптивной вёрстки на сетке Boostrap 4
 Создадим адаптивную разметку блока веб-страницы, приведённого на рисунке, с помощью сетки Bootstrap 4. 
  1. Создаём разметку блока для мобильных устройств (xs).
 
-<div class="row">
-    <div class="col-12"> (1) </div>
-    <div class="col-12"> (2) </div>
-    <div class="col-12"> (3) </div>
-    <div class="col-12"> (4) </div>
-    <div class="col-12"> (5) </div>
-</div>
+`<div class="row">`
+    `<div class="col-12"> (1) </div>`
+    `<div class="col-12"> (2) </div>`
+    `<div class="col-12"> (3) </div>`
+    `<div class="col-12"> (4) </div>`
+    `<div class="col-12"> (5) </div>`
+`</div>`
 2. Настраиваем разметку для контрольной точки sm:
 
-<div class="row">
-    <div class="col-12 col-sm-6"> (1) </div>
-    <div class="col-12 col-sm-6"> (2) </div>
-    <div class="col-12 col-sm-6"> (3) </div>
-    <div class="col-12 col-sm-6"> (4) </div>
-    <div class="col-12 col-sm-12"> (5) </div>
-</div>
+`<div class="row">`
+    `<div class="col-12 col-sm-6">` (1) `</div>`
+    `<div class="col-12 col-sm-6">` (2) `</div>`
+    `<div class="col-12 col-sm-6">` (3) `</div>`
+    `<div class="col-12 col-sm-6">` (4) `</div>`
+    `<div class="col-12 col-sm-12">` (5) `</div>`
+`</div>`
 3. Устанавливаем блокам количество колонок, которые они должны иметь на устройствах md и lg:
 
-<div class="row">
-    <div class="col-12 col-sm-6 col-md-4"> (1) </div>
-    <div class="col-12 col-sm-6 col-md-4"> (2) </div>
-    <div class="col-12 col-sm-6 col-md-4"> (3) </div>
-    <div class="col-12 col-sm-6 col-md-6"> (4) </div>
-    <div class="col-12 col-sm-12 col-md-6"> (5) </div>
+`<div class="row">`
+    `<div class="col-12 col-sm-6 col-md-4"> (1) </div>`
+    `<div class="col-12 col-sm-6 col-md-4"> (2) </div>`
+    `<div class="col-12 col-sm-6 col-md-4"> (3) </div>`
+    `<div class="col-12 col-sm-6 col-md-6"> (4) </div>`
+    `<div class="col-12 col-sm-12 col-md-6"> (5) </div>`
 </div>
 4. Создаём разметку для xl:
 
-<div class="row">
-    <div class="col-12 col-sm-6 col-md-4 col-xl"> (1) </div>
-    <div class="col-12 col-sm-6 col-md-4 col-xl"> (2) </div>
-    <div class="col-12 col-sm-6 col-md-4 col-xl"> (3) </div>
-    <div class="col-12 col-sm-6 col-md-6 col-xl"> (4) </div>
-    <div class="col-12 col-sm-12 col-md-6 col-xl"> (5) </div>
+`<div class="row">`
+    `<div class="col-12 col-sm-6 col-md-4 col-xl"> (1) </div>`
+    `<div class="col-12 col-sm-6 col-md-4 col-xl"> (2) </div>`
+    `<div class="col-12 col-sm-6 col-md-4 col-xl"> (3) </div>`
+    `<div class="col-12 col-sm-6 col-md-6 col-xl"> (4) </div>`
+    `<div class="col-12 col-sm-12 col-md-6 col-xl"> (5) </div>`
 </div>
 Убираем ненужные контрольные точки у адаптивных блоков:
 
-<div class="row">
-    <div class="col-12 col-sm-6 col-md-4 col-xl"> (1) </div>
-    <div class="col-12 col-sm-6 col-md-4 col-xl"> (2) </div>
-    <div class="col-12 col-sm-6 col-md-4 col-xl"> (3) </div>
-    <div class="col-12 col-sm-6 col-xl"> (4) </div>
-    <div class="col-sm-12 col-md-6 col-xl"> (5) </div>
-</div>
+`<div class="row">`
+    `<div class="col-12 col-sm-6 col-md-4 col-xl"> (1) </div>`
+    `<div class="col-12 col-sm-6 col-md-4 col-xl"> (2) </div>`
+    `<div class="col-12 col-sm-6 col-md-4 col-xl"> (3) </div>`
+    `<div class="col-12 col-sm-6 col-xl"> (4) </div>`
+    `<div class="col-sm-12 col-md-6 col-xl"> (5) </div>`
+`</div>`
 Кроме этого, изначально в Bootstrap 4 адаптивный блок имеет ширину, равную 100%. Это позволяет при создании адаптивных блоков не указывать количество колонок, если их первоначальная ширина должна быть равна 12 колонок (100%).
 
 <div class="row">
