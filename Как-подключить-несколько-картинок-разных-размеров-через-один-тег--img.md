@@ -1,18 +1,18 @@
 Какую проблему решают разные разрешения? В зависимости от устройства нужно отобразить одно и то же изображение, но разных размеров. 
 
-Стандартный элемент `[<img>](https://developer.mozilla.org/ru/docs/Web/HTML/Element/img)` обычно позволяет указать только один  путь к файлу:
+Стандартный элемент <img> обычно позволяет указать только один  путь к файлу:
 
 `<img src="elva-fairy-800w.jpg" alt="Elva dressed as a fairy">`
 
-Однако есть два атрибута — `[srcset](https://developer.mozilla.org/ru/docs/Web/HTML/Element/img#attr-srcset)` and `[sizes](https://developer.mozilla.org/ru/docs/Web/HTML/Element/img#attr-sizes)` — позволяющих добавить дополнительные изображения с пометками, чтобы браузер выбрал подходящее. 
+Однако есть два атрибута — srcset and sizes — позволяющих добавить дополнительные изображения с пометками, чтобы браузер выбрал подходящее. 
 
 *Пример*
 
-`<img srcset="elva-fairy-320w.jpg 320w,
+``<img srcset="elva-fairy-320w.jpg 320w,
              elva-fairy-480w.jpg 480w,
              elva-fairy-800w.jpg 800w"sizes="(max-width: 320px) 280px,
             (max-width: 480px) 440px,
-            800px"src="elva-fairy-800w.jpg" alt="Elva dressed as a fairy">`
+            800px"src="elva-fairy-800w.jpg" alt="Elva dressed as a fairy">``
 
 **`srcset`** включает названия изображений, среди которых браузер выберет нужное и их размеры. ****Перед каждой запятой части значения в таком порядке:
 
@@ -37,8 +37,8 @@
 
 И это всё! На текущий момент, если поддерживающий браузер с viewport width 480px загрузит страницу, медиа-условие `(max-width: 480px)` будет истинно, следовательно, будет выбран слот `440px`, тогда будет загружено изображение `elva-fairy-480w.jpg`, так как свойство ширины (`480w`) наиболее близко значение `440px`. Условно, изображение 800px занимает на диске 128KB, в то время как версия в 480px только 63KB — экономия в 65KB. Теперь представьте, что у вас страница, на которой много изображений. Используя это технику, вы обеспечите мобильным пользователям большую пропускную способность.
 
-Старые браузеры, не поддерживающие эти возможности, просто проигнорируют их и возьмут изображение по адресу из атрибута `[src](https://developer.mozilla.org/ru/docs/Web/HTML/Element/img#attr-src)`.
+Старые браузеры, не поддерживающие эти возможности, просто проигнорируют их и возьмут изображение по адресу из атрибута src.
 
-**Note**: строка `<meta name="viewport" content="width=device-width">` в описании элемента `[<head>](https://developer.mozilla.org/ru/docs/Web/HTML/Element/head)` заставляет мобильные браузеры адаптировать их реальный viewport width для загрузки web-страниц (некоторые мобильные браузеры нечестны насчёт своего viewport width, вместо этого они загружают страницу в большем viewport width, а затем ужимают её, что не очень хорошо сказывается на наших отзывчивых изображениях или дизайне).
+**Note**: строка `<meta name="viewport" content="width=device-width">` в описании элемента <head> заставляет мобильные браузеры адаптировать их реальный viewport width для загрузки web-страниц (некоторые мобильные браузеры нечестны насчёт своего viewport width, вместо этого они загружают страницу в большем viewport width, а затем ужимают её, что не очень хорошо сказывается на наших отзывчивых изображениях или дизайне).
 
-Подробнее: https://developer.mozilla.org/ru/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images
+_Подробнее: https://developer.mozilla.org/ru/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images_
