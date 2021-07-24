@@ -36,4 +36,4 @@
 
 * [::placeholder](https://github.com/itgirlschool/wiki/wiki/::placeholder)
 
-* [Тег figure](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--figure)
+* [Тег `<figure>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--figure)
