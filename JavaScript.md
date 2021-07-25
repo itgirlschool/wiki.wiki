@@ -31,3 +31,5 @@
 
 [This](https://github.com/itgirlschool/wiki/wiki/This)
 
+[Прототип](https://github.com/itgirlschool/wiki/wiki/Прототип)
+
