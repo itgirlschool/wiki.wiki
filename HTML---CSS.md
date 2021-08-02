@@ -1,5 +1,4 @@
-* [Атрибут `required`]
-(https://github.com/itgirlschool/wiki/wiki/%D0%90%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82-%60required%60-HTML-%D1%82%D0%B5%D0%B3%D0%B0-%60-input-%60)
+* [Атрибут `required`](https://github.com/itgirlschool/wiki/wiki/%D0%90%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82-%60required%60-HTML-%D1%82%D0%B5%D0%B3%D0%B0-%60-input-%60)
 
 * [Псевдоэлемент `::first letter`](https://github.com/itgirlschool/wiki/wiki/%D0%9F%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82--::first-letter)
 * [Тег `<bgsound>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--bgsound)
