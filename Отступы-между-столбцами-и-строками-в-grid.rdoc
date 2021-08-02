@@ -19,4 +19,50 @@
     gap: 10px;
 }
 
+ПРИМЕР:
+Создадим 6 элементов, сделаем из них сетку grid.
 
+HTML:
+
+```
+<div class="container">
+        <div class="item">1</div>
+        <div class="item">2</div>
+        <div class="item">3</div>
+        <div class="item">4</div>
+        <div class="item">5</div>
+        <div class="item">6</div>
+    </div>
+```
+
+CSS:
+
+```jsx
+.item {
+            text-align: center;
+            background-color: pink;
+            border: 1px solid red;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+        }
+```
+
+Вот что получилось в браузере:
+[[https://github.com/itgirlschool/wiki/blob/main/pictures/grid_gap_primer1.png|alt=grid]]
+
+Чтобы сделать отступы между столбцами и строками добавим свойство gap:
+
+CSS:
+```jsx
+.container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+        }
+```
+
+В браузере:
+[[https://github.com/itgirlschool/wiki/blob/main/pictures/grid_gap_primer2.png|alt=grid-gap]]
