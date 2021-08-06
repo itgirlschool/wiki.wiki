@@ -16,3 +16,5 @@
 `Object.keys(dog); // ["name", "age", "color", "bark"]`
 
 `Object.keys(cat); // ["name", "age", "color"]`
+
+`Object.keys(anyObject)` возвращает массив, содержащий все ключи объекта anyObject.
