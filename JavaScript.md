@@ -52,3 +52,6 @@
 [Метод Array.isArray()](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-Array.isArray())
 
 [Глобальная функция isFinite()](https://github.com/itgirlschool/wiki/wiki/isFinite())
+
+
+[Метод splice()] (https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-splice())
