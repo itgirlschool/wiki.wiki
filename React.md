@@ -1,1 +1,3 @@
 [Полезные внешние React-компоненты](https://github.com/itgirlschool/wiki/wiki/Полезные-внешние-React-компоненты)
+
+[Функциональные и классовые компоненты, пропсы](https://github.com/itgirlschool/wiki/wiki/Функциональные-и-классовые-компоненты,-пропсы)
