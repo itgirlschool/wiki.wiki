@@ -53,6 +53,7 @@
 
 [Глобальная функция isFinite()](https://github.com/itgirlschool/wiki/wiki/isFinite())
 
+[Функция parseInt()](https://github.com/itgirlschool/wiki/wiki/parseInt())
 
 [Метод splice()](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-splice())
 
