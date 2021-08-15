@@ -60,3 +60,5 @@
 [Метод slice()](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-slice())
 
 [Метод indexOf()](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-indexOf(-))
+
+[Single Page Application](https://github.com/itgirlschool/wiki/wiki/Single-Page-Application)
