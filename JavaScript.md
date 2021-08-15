@@ -63,4 +63,3 @@
 
 [Single Page Application](https://github.com/itgirlschool/wiki/wiki/Single-Page-Application)
 
-[LocalStorage, sessionStorage] 
