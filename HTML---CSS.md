@@ -11,6 +11,8 @@
 
 * [CSS Shape-Circle](https://github.com/itgirlschool/wiki/wiki/CSS-Shape---Circle)
 
+* [CSS свойство `mix-blend-mode`](https://github.com/itgirlschool/wiki/wiki/CSS-свойство-mix-blend-mode)
+
 * [CSS свойство `transform-style`](https://github.com/itgirlschool/wiki/wiki/CSS3-свойство-transform-style)
 
 * [CSS свойство `perspective`](https://github.com/itgirlschool/wiki/wiki/CSS3-свойство-perspective)
