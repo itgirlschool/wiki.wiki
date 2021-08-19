@@ -1,4 +1,5 @@
-* [Гайд по ToolTip] (https://github.com/itgirlschool/wiki/wiki/%D0%93%D0%B0%D0%B9%D0%B4--%D0%BF%D0%BE-tooltip-(%D1%82%D1%83%D0%BB%D1%82%D0%B8%D0%BF))
+
+* [Гайд по ToolTip](https://github.com/itgirlschool/wiki/wiki/%D0%93%D0%B0%D0%B9%D0%B4--%D0%BF%D0%BE-tooltip-(%D1%82%D1%83%D0%BB%D1%82%D0%B8%D0%BF).)
 
 * [Атрибут `required`](https://github.com/itgirlschool/wiki/wiki/%D0%90%D1%82%D1%80%D0%B8%D0%B1%D1%83%D1%82-%60required%60-HTML-%D1%82%D0%B5%D0%B3%D0%B0-%60-input-%60)
 
