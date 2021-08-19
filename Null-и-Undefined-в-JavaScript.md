@@ -78,3 +78,4 @@ let test = undefined;
 Другой способ применения null — явное «зануливание» переменной (object = null), когда ссылка на объект больше не требуется. Кстати, это считается хорошей практикой. Присваивая null, вы фактически удаляете ссылку на объект, и если на него нет других ссылок, он отправляется к сборщику мусора, таким образом возвращая доступную память.
 _используемые материалы: https://frontender.info/exploring-the-abyss-of-null-and-undefined-in-javascript/
 https://devacademy.ru/article/ponimanie-null-i-undefined-v-javascript
+https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/null
