@@ -28,7 +28,7 @@
      while (i<a.length && a[i]<=0){
          i++;
      }
-     console.log(i);
+     console.log(i); //выведет 3
 
 ## Пример 2
 
@@ -44,4 +44,5 @@
      if (i===a.length)
          console.log("true");
      else
-         console.log("false");
+         console.log("false"); 
+     //выведет false
