@@ -23,25 +23,25 @@
 
 Условие: найти количество элементов (k) до первого положительного числа в массиве (a)
 
-let i =0;
-let a = [-1, -2, -3, 4, -5];
-while (i<a.length && a[i]<=0){
-    i++;
-}
-console.log(i);
+     let i =0;
+     let a = [-1, -2, -3, 4, -5];
+     while (i<a.length && a[i]<=0){
+         i++;
+     }
+     console.log(i);
 
 ## Пример 2
 
 
 Условие: вывести true, если массивы одинаковых размеров a и b равны, в противном случае вывести false
 
-let i =0;
-let a = [1, 2, 3, 4, 5];
-let b = [1, 2, 3, -4, 5];
-while (i<a.length && a[i]===b[i]){
-    i++;
-}
-if (i===a.length)
-    console.log("true");
-else
-    console.log("false");
+     let i =0;
+     let a = [1, 2, 3, 4, 5];
+     let b = [1, 2, 3, -4, 5];
+     while (i<a.length && a[i]===b[i]){
+         i++;
+     }
+     if (i===a.length)
+         console.log("true");
+     else
+         console.log("false");
