@@ -4,3 +4,6 @@
 
 [Расширения VSCode для React](https://github.com/itgirlschool/wiki/wiki/Расширения-VSCode-для-React)
 
+[Организация папок в React проекте](https://github.com/itgirlschool/wiki/wiki/Организация-папок-в-React-проекте)
+
+
