@@ -2,22 +2,22 @@
 
 Один из самых простых способов передачи данных в компоненты — это props (свойства).
 Как известно, разметка в компонентах рендерится так:
-class C extends React.Component {
- render() {
- return (
- <div>
- C component
- </div>
- )
- }
-}
-class P extends React.Component {
- render() {
- return (
- <C />
- )
- }
-}
+`class C extends React.Component {`
+ `render() {`
+ `return (`
+ `<div>`
+ `C component`
+ `</div>`
+ `)`
+ `}`
+`}`
+`class P extends React.Component {`
+ `render() {`
+ `return (`
+ `<C />`
+ `)`
+ `}`
+`}`
 
  
 C фактически отображается в P, так как P является его родительским компонентом. 
