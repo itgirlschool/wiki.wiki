@@ -78,3 +78,5 @@
 [Видео фон (backgroung video)](https://github.com/itgirlschool/wiki/blob/main/Видео%20фон%20(backgroung%20video).md)
 
 [Калькулятор стоимости автомобиля](https://github.com/itgirlschool/wiki/blob/main/Калькулятор%20стоимости%20автомобился.md)
+
+[Метод charCodeAt](https://github.com/itgirlschool/wiki/blob/main/Метод%20charCodeAt.md)
