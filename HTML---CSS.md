@@ -16,6 +16,8 @@
 
 * [CSS Position](https://github.com/itgirlschool/wiki/wiki/CSS-position)
 
+* [CSS свойство `filter`](https://github.com/itgirlschool/wiki/wiki/CSS3-свойство-filter)
+
 * [CSS свойство `mix-blend-mode`](https://github.com/itgirlschool/wiki/wiki/CSS-свойство-mix-blend-mode)
 
 * [CSS свойство `transform-style`](https://github.com/itgirlschool/wiki/wiki/CSS3-свойство-transform-style)
