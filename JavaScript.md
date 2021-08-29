@@ -80,3 +80,5 @@
 [Калькулятор стоимости автомобиля](https://github.com/itgirlschool/wiki/blob/main/Калькулятор%20стоимости%20автомобился.md)
 
 [Метод charCodeAt](https://github.com/itgirlschool/wiki/blob/main/Метод%20charCodeAt.md)
+
+[Браузерные события](https://github.com/itgirlschool/wiki/wiki/%D0%91%D1%80%D0%B0%D1%83%D0%B7%D0%B5%D1%80%D0%BD%D1%8B%D0%B5-%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F)
