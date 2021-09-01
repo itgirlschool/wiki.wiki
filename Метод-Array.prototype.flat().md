@@ -40,5 +40,5 @@ arr1.flat();
 ![flat-browsers](https://i.pinimg.com/originals/10/c6/b2/10c6b29764c2d5c9b75e7ccebe079b57.jpg)
 ## Примечание
 Использованные источники
-* [MDN (flat)](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
+* [MDN](https://developer.mozilla.org/ru/docs/Web/JavaScript/Reference/Global_Objects/Array/flat)
 * [Справочник hexlet](https://ru.hexlet.io/blog/posts/flat-i-flatmap-novye-metody-dlya-raboty-s-massivami-v-ecmascript)
