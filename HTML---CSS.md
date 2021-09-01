@@ -66,3 +66,5 @@
 * [Блочные и строчные Html теги](https://github.com/itgirlschool/wiki/wiki/%D0%91%D0%BB%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-%D0%B8-%D1%81%D1%82%D1%80%D0%BE%D1%87%D0%BD%D1%8B%D0%B5-Html-%D1%82%D0%B5%D0%B3%D0%B8)
 * [Тег img](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--img)
 * [Тег br](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3---br-)
+
+* [Перенос слов в CSS](https://github.com/itgirlschool/wiki/wiki/Перенос-слов-в-CSS)
