@@ -13,3 +13,5 @@
 [Обработка событий](https://github.com/itgirlschool/wiki/wiki/Обработка-событий)
 
 [React библиотеки для стилизации](https://github.com/itgirlschool/wiki/wiki/React-библиотеки-для-стилизации)
+
+[Использование Font Awesome 5 с React](https://github.com/itgirlschool/wiki/wiki/_new)
