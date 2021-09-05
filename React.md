@@ -15,3 +15,6 @@
 [React библиотеки для стилизации](https://github.com/itgirlschool/wiki/wiki/React-библиотеки-для-стилизации)
 
 [Использование Font Awesome 5 с React](https://github.com/itgirlschool/wiki/wiki/_new)
+
+[Списки и ключи](https://github.com/itgirlschool/wiki/wiki/Списки_и_ключи)
+
