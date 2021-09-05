@@ -18,3 +18,5 @@
 
 [Списки и ключи](https://github.com/itgirlschool/wiki/wiki/Списки_и_ключи)
 
+[Формы в React](https://github.com/itgirlschool/wiki/wiki/Формы-в-React)
+
