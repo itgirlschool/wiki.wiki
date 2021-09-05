@@ -92,3 +92,5 @@
 [Видео фон (backgroung video)](https://github.com/itgirlschool/wiki/blob/main/Видео%20фон%20(backgroung%20video).md)
 
 [Калькулятор стоимости автомобиля](https://github.com/itgirlschool/wiki/blob/main/Калькулятор%20стоимости%20автомобился.md)
+
+[Оператор (+)] (https://github.com/itgirlschool/wiki/wiki/%D0%9E%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D0%BE%D1%80-('%D0%BF%D0%BB%D1%8E%D1%81-')-%D0%B2-JavaScript)
