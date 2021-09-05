@@ -68,3 +68,4 @@
 * [Тег br](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3---br-)
 
 * [Перенос слов в CSS](https://github.com/itgirlschool/wiki/wiki/Перенос-слов-в-CSS)
+*[Тег `<small>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--small)
