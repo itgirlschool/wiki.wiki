@@ -6,7 +6,7 @@
 
 [Организация папок в React проекте](https://github.com/itgirlschool/wiki/wiki/Организация-папок-в-React-проекте)
 
-[Какие нужны навыки React-разработчику] (https://github.com/itgirlschool/wiki/wiki/Какие-нужны-навыки-React-разработчику)
+[Какие нужны навыки React-разработчику](https://github.com/itgirlschool/wiki/wiki/Какие-нужны-навыки-React-разработчику)
 
 [Условный рендеринг](https://github.com/itgirlschool/wiki/wiki/Условный-рендеринг)
 
