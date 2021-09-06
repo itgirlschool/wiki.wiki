@@ -6,6 +6,8 @@
 
 [Организация папок в React проекте](https://github.com/itgirlschool/wiki/wiki/Организация-папок-в-React-проекте)
 
+[Какие нужны навыки React-разработчику] (https://github.com/itgirlschool/wiki/wiki/Какие-нужны-навыки-React-разработчику)
+
 [Условный рендеринг](https://github.com/itgirlschool/wiki/wiki/Условный-рендеринг)
 
 [Знакомство с JSX](https://github.com/itgirlschool/wiki/wiki/%D0%97%D0%BD%D0%B0%D0%BA%D0%BE%D0%BC%D1%81%D1%82%D0%B2%D0%BE-%D1%81-JSX)
@@ -18,6 +20,3 @@
 
 [Списки и ключи](https://github.com/itgirlschool/wiki/wiki/Списки_и_ключи)
 
-[Формы в React](https://github.com/itgirlschool/wiki/wiki/Формы-в-React)
-
-[Props vs State. Разница](https://github.com/itgirlschool/wiki/wiki/Props-vs-State.-%D0%A0%D0%B0%D0%B7%D0%BD%D0%B8%D1%86%D0%B0)
