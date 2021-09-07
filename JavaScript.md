@@ -38,6 +38,8 @@
 
 [Метод Array.prototype.flat()](https://github.com/itgirlschool/wiki/wiki/Метод-Array.prototype.flat())
 
+[Метод Array.prototype.sort()](https://github.com/itgirlschool/wiki/wiki/Метод-Array.prototype.sort())
+
 [Метод apply()](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-apply())
 
 [Метод splice()](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-splice())
