@@ -20,3 +20,4 @@
 
 [Списки и ключи](https://github.com/itgirlschool/wiki/wiki/Списки_и_ключи)
 
+[Формы в React](https://github.com/itgirlschool/wiki/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D1%8B)
