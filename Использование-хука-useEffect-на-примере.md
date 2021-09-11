@@ -1,5 +1,3 @@
-# Использование хука useEffect на примере
-
 ## Теория
 Хук useEffect решает задачи всех используемых в примере методов жизненного цикла (componentDidMount, componentDidUpdate, и componentWillUnmount). Какие параметры принимает useEffect и с какими условиями его можно вызывать?
 
