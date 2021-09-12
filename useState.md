@@ -123,3 +123,99 @@ function Count() {
 ```
 Теперь каждый раз по клику, мы получим нужный результат +2.
 
+## Работа с объектами
+
+Часто требуется использовать большое количество состояний в одном компоненте. Рассмотрим кейс с формой, содержащей несколько полей.
+
+Пример:
+```
+
+import React, {useState} from 'react'
+
+function LoginForm() {
+  const [name, setName] = useState('');
+  const [password, setPassword] = useState('');
+
+  const submit = (e) => {
+    e.preventDefault();
+    console.log(name, password);
+  };
+
+  return (
+    <form onSubmit={submit}>
+      <label>
+        Имя:
+        <input
+          value={name}
+          onChange={event => setName(event.target.value)}
+          name="name"
+          type="text"
+        />
+      </label>
+        <label>
+        Пароль:
+        <input
+          value={password}
+          onChange={event => setPassword(event.target.value)}
+          name="password"
+          type="password"
+        />
+      </label>
+          <button>Отправить</button>
+    </form>
+  );
+}
+```
+Чтобы не писать useState множество раз, можно использовать объект (или массив) для хранения всего состояния целиком. На примере объекта, посмотрим как можно работать с формой.
+
+Пример: 
+```
+
+function LoginForm() {
+
+  const [form, setForm] = useState({
+    name: '',
+    password: ''
+  });
+
+  const submit = e => {
+    e.preventDefault();
+    console.log(form.username, form.password);
+  };
+
+  const update = e => {
+    setState({
+      ...form,
+      [e.target.name]: e.target.value
+    });
+  };
+
+  return (
+    <form onSubmit={submit}>
+
+      <label>
+     	Имя:
+        <input
+          value={form.name}
+          name="name"
+          onChange={update}
+        />
+      </label>
+      
+    <label>
+        Пароль:
+        <input
+          value={form.password}
+          name="password"
+          type="password"
+          onChange={update}
+        />
+      </label>
+
+      <button>Отправить</button>
+    </form>
+  );
+}
+```
+В useState помещаем начальное состояние формы. При отправлении формы вызываем метод submit, в котором увидим текущее состояние. Для изменения состояний input’ов используется метод update, в котором через атрибут name и value из e.target получаем данные и при изменении отправляем их как новое состояние формы через setState. Чтобы каждый раз не ‘перетирать’ предыдущее состояние другого input’a, используется спред оператор (…), позволяющий копировать предыдущее состояние.
+
