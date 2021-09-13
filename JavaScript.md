@@ -85,7 +85,7 @@
 
 [Ключевое слово super (конструктор, ООП)](https://github.com/itgirlschool/wiki/blob/main/%D0%9A%D0%BB%D1%8E%D1%87%D0%B5%D0%B2%D0%BE%D0%B5%20%D1%81%D0%BB%D0%BE%D0%B2%D0%BE%20super%20(%D0%BA%D0%BE%D0%BD%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D0%BE%D1%80%2C%20%D0%9E%D0%9E%D0%9F).md)
 
-[Команда Object.keys()](https://github.com/itgirlschool/wiki/wiki/%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0-Object.keys())
+[Object.keys, values, entries](https://github.com/itgirlschool/wiki/wiki/Object.keys,-values,-entries)
 
 [Single Page Application](https://github.com/itgirlschool/wiki/wiki/Single-Page-Application)
 
