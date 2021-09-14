@@ -27,3 +27,5 @@
 [Композиция против наследования](https://github.com/itgirlschool/wiki/wiki/Композиция-против-наследования)
 
 [Дебаг кода с помощью React Developer Tools](https://github.com/itgirlschool/wiki/wiki/Дебаг-кода-с-помощью-React-Developer-Tools)
+
+[Match, location, history](https://github.com/itgirlschool/wiki/wiki/Match,-location,-history)
