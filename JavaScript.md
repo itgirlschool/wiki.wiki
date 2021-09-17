@@ -125,3 +125,5 @@
 [Стили и классы](https://github.com/itgirlschool/wiki/wiki/%D0%A1%D1%82%D0%B8%D0%BB%D0%B8-%D0%B8-%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D1%8B)
 
 [JSON](https://github.com/itgirlschool/wiki/blob/main/JavaScript%20Object%20Notation.md)
+
+[innerHTML](https://github.com/itgirlschool/wiki/wiki/innerHTML)
