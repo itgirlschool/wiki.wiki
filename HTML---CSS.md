@@ -77,3 +77,5 @@
 * [Создание красивых теней CSS](https://github.com/itgirlschool/wiki/wiki/Создание-красивых-теней-CSS)
 
 * [Тег `<button>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--button)
+
+* [Тег `<audio>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--audio-)
