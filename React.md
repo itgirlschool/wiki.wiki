@@ -20,6 +20,8 @@
 
 [Использование хука useEffect на примере](https://github.com/itgirlschool/wiki/wiki/Использование-хука-useEffect-на-примере)
 
+[Передача данных между компонентами в React](https://github.com/itgirlschool/wiki/wiki/Передача-данных-между-компонентами-в-React)
+
 [Списки и ключи](https://github.com/itgirlschool/wiki/wiki/Списки_и_ключи)
 
 [Формы в React](https://github.com/itgirlschool/wiki/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D1%8B)
