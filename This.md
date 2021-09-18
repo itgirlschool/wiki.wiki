@@ -4,21 +4,37 @@ This — это ключевое слово, используемое в JavaScr
 
 Контекст this меняется в зависимости от его использования. В большинстве случаев значение this определяется тем, каким образом вызвана функция. Значение this не может быть установлено путём присваивания во время исполнения кода и может иметь разное значение при каждом вызове функции. В ES5 представлен метод bind(), который используется для привязки значения ключевого слова this независимо от того, как вызвана функция. Также в ES2015 представлены стрелочные функции, которые не создают собственные привязки к this (они сохраняют значение this лексического окружения, в котором были созданы).
 
-### Пример использования this:
+### Пример использования this: 
+Типичная ситуация, у нас есть радиокнопки, и нам нужно извлечь информацию, какую именно радиокнопку выбрал пользователь, и это мы можем сделать при помощи this, прописав его в функцию, таким образом мы можем вывести сам элемент(input), который запустил функцию, так и какие-то его параметры, как, например, value - в примере ниже.
+
 **html**
 
-     <body>
-         <div onclick = "changeDiv(this)">Первый</div>
-         <div onclick = "changeDiv(this)">Второй</div>
-         <div onclick = "changeDiv(this)">Третий</div>
-         <script src="./twotask.js"></script>
-     </body>
+       <form action="#">
+      
+            <input type="radio" id="color1" name="color" onclick="getNumber(this)" value="1"/>
+            <label for="color1">1</label>
+  
+            <input type="radio" id="color2" name="color" onclick="getNumber(this)" value="2"/>
+            <label for="color2">2</label>
+  
+            <input type="radio" id="color3" name="color" onclick="getNumber(this)" value="3"/>
+            <label for="color3">3</label>
+  
+            <input type="radio" id="color4" name="color" onclick="getNumber(this)" value="4"/>
+            <label for="color4">4</label>
+  
+            <input type="radio" id="color5" name="color" onclick="getNumber(this)" value="5"/>
+            <label for="color5">5</label>
+            
+        </form>
 
 **js**
 
-     function changeDiv(sender){
-     sender.classList.add("selected");
+     function getNumber(val){
+         let numberColor = val.value;
+         console.log(numberColor);
      }
+_* так как в функцию мы передаем информацию, то нам надо в круглых скобках это отобразить, само слово мы придумываем, например, если мы напишем elem, то и потом при поиске того же value будем писать elem.value._
 
 Для доступа к данным объекта внутри метода также используется ключевое слово this. Внутри методов оно ссылается на текущий объект, к которому привязан метод. Правда так this работает только для обычных функций. У стрелочных другой принцип. Это главное различие между стрелочными и обычными функциями. 
 this дает возможность не только читать данные, но и менять их.
