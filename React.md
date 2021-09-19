@@ -31,3 +31,5 @@
 [Дебаг кода с помощью React Developer Tools](https://github.com/itgirlschool/wiki/wiki/Дебаг-кода-с-помощью-React-Developer-Tools)
 
 [Match, location, history](https://github.com/itgirlschool/wiki/wiki/Match,-location,-history)
+
+[Рефы и DOM](https://github.com/itgirlschool/wiki/wiki/Рефы-и-DOM)
