@@ -35,3 +35,5 @@
 [Рефы и DOM](https://github.com/itgirlschool/wiki/wiki/Рефы-и-DOM)
 
 [useContext](https://github.com/itgirlschool/wiki/wiki/useContext)
+
+[Как правильно прописывать условия в React](https://github.com/itgirlschool/wiki/wiki/Как-правильно-прописывать-условия-в-React%3F)
