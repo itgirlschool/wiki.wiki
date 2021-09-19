@@ -79,3 +79,5 @@
 * [Тег `<button>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--button)
 
 * [Тег `<audio>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--audio-)
+
+* [Тег address](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--adress)
