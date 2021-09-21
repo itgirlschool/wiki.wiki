@@ -36,6 +36,8 @@
 
 [Рефы и DOM](https://github.com/itgirlschool/wiki/wiki/Рефы-и-DOM)
 
+[ShouldComponentUpdate и PureComponent](https://github.com/itgirlschool/wiki/wiki/ShouldComponentUpdate-и-PureComponent)
+
 [useContext](https://github.com/itgirlschool/wiki/wiki/useContext)
 
 [Как правильно прописывать условия в React](https://github.com/itgirlschool/wiki/wiki/Как-правильно-прописывать-условия-в-React%3F)
