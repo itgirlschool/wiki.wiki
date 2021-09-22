@@ -127,3 +127,6 @@
 [JSON](https://github.com/itgirlschool/wiki/blob/main/JavaScript%20Object%20Notation.md)
 
 [innerHTML](https://github.com/itgirlschool/wiki/wiki/innerHTML)
+
+[Шаблоны регулярных выражений](https://github.com/itgirlschool/wiki/wiki/Шаблоны-регулярных-выражений)
+
