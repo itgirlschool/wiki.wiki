@@ -52,6 +52,8 @@
 
 [Метод charCodeAt](https://github.com/itgirlschool/wiki/blob/main/Метод%20charCodeAt.md)
 
+[Методы Object.freeze() vs Object.seal() vs Object. preventExtensions()](https://github.com/itgirlschool/wiki/wiki/Методы-Object.freeze()-vs-Object.seal()-vs-Object.-preventExtensions())
+
 [Глобальная функция isFinite()](https://github.com/itgirlschool/wiki/wiki/isFinite())
 
 [Функция parseInt()](https://github.com/itgirlschool/wiki/wiki/parseInt())
