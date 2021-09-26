@@ -55,17 +55,18 @@ null - это назначаемое значение, т.е. должно бы�
      let account; // undefined
 в отличие от undefined, которые могут быть явно назначены или не назначены:  
  
-let test = undefined;
-     let user; 
-     console.log(test); // undefined
-     console.log(user); // undefined
+     let test = undefined;
+          let user; 
+          console.log(test); // undefined
+          console.log(user); // undefined
 Еще пример: 
-     var element;
-     // значение переменной element до её инициализации не определённо: undefined
 
-     element = document.getElementById('not-exists');
-     // здесь при попытке получения несуществующего элемента, метод getElementById возвращает null
-     // переменная element теперь инициализирована значением null, её значение определено
+          var element;
+          // значение переменной element до её инициализации не определённо: undefined
+
+          element = document.getElementById('not-exists');
+          // здесь при попытке получения несуществующего элемента, метод getElementById возвращает null
+          // переменная element теперь инициализирована значением null, её значение определено
 
 В документации на MDN написано следующее:
 
