@@ -66,7 +66,6 @@ alert(lengths); // 5,7,6
 
 let arr = [1, 2, 3, 4, 5];
 
-// убрано начальное значение (нет 0 в конце)
 let result = arr.reduce((sum, current) => sum + current);
 
 alert( result ); // 15
