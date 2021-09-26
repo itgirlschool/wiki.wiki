@@ -9,7 +9,7 @@
 
   `input.oninput = function() {`
 
-    `result.innerHTML = input.value;`
+    result.innerHTML = input.value;
 
   `};`
 
