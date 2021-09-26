@@ -1,4 +1,6 @@
-[Метод isNaN()](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-isNaN())Здесь будут собраны статьи по JavaScript
+Здесь будут собраны статьи по JavaScript
+
+[Метод isNaN()](https://github.com/itgirlschool/wiki/wiki/%D0%9C%D0%B5%D1%82%D0%BE%D0%B4-isNaN())
 
 [Советы по стилю кода.](https://github.com/itgirlschool/wiki/wiki/%D0%A1%D0%BE%D0%B2%D0%B5%D1%82%D1%8B-%D0%BF%D0%BE-%D1%81%D1%82%D0%B8%D0%BB%D1%8E-%D0%BA%D0%BE%D0%B4%D0%B0)
 
