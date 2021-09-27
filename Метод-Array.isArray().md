@@ -1,15 +1,17 @@
-##  Сводка
+##   Сводка
 
-**typeof** не может отличить простой объект от массива:
+**_typeof_** не может отличить простой объект от массива:
+```javascript
+alert(typeof {}); // object
+alert(typeof []); // тоже object
+```
 
-`alert(typeof {}); // object`<br>
-`alert(typeof []); // тоже object`<br>
-
-Метод **Array.isArray()** определяет является ли переданное значение массивом и возвращает _true_ или _false_.
+Метод **_Array.isArray()_** определяет является ли переданное значение массивом и возвращает _true_ или _false_.
 
 ## Синтаксис
-
-`Array.isArray(объект для проверки)`
+```javascript
+Array.isArray(объект для проверки)
+```
 
 ## Возвращаемое значение
 
@@ -17,18 +19,20 @@ _true_ если объект является массивом; иначе, _fal
 
 ## Примеры
 
-**Все следующие вызовы вернут _true_**<br>
-`Array.isArray([]);`<br>
-`Array.isArray([1]);`<br>
-`Array.isArray(new Array());`<br>
-
-**Все следующие вызовы вернут _false_**<br>
-`Array.isArray();`<br>
-`Array.isArray({});`<br>
-`Array.isArray(null);`<br>
-`Array.isArray(undefined);`<br>
-`Array.isArray(17);`<br>
-`Array.isArray("Array");`<br>
-`Array.isArray(true);`<br>
-`Array.isArray(false);`<br>
-
+**Все следующие вызовы вернут _true_**
+```javascript
+Array.isArray([]);
+Array.isArray([1]);
+Array.isArray(new Array());
+```
+**Все следующие вызовы вернут _false_**
+```javascript
+Array.isArray();
+Array.isArray({});
+Array.isArray(null);
+Array.isArray(undefined);
+Array.isArray(17);
+Array.isArray("Array");
+Array.isArray(true);
+Array.isArray(false);
+```
