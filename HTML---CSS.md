@@ -83,3 +83,5 @@
 * [Тег address](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--adress)
 
 * [Тег object](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3-object)
+
+* [Тег `<dialog>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3---dialog-)
