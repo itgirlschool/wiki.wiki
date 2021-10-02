@@ -47,3 +47,5 @@
 [Рендер-пропсы](https://github.com/itgirlschool/wiki/wiki/Рендер-пропсы)
 
 [Как подключить и использовать Axios](https://github.com/itgirlschool/wiki/wiki/Как-подключить-и-использовать-Axios%3F)
+
+[Предохранители](https://github.com/itgirlschool/wiki/wiki/Предохранители)
