@@ -45,3 +45,5 @@
 [Фейковые REST API для использования в React](https://github.com/itgirlschool/wiki/wiki/Фейковые-REST-API-для-использования-в-React)
 
 [Рендер-пропсы](https://github.com/itgirlschool/wiki/wiki/Рендер-пропсы)
+
+[Как подключить и использовать Axios](https://github.com/itgirlschool/wiki/wiki/Как-подключить-и-использовать-Axios%3F)
