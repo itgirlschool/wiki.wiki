@@ -82,8 +82,10 @@
 
 * [Тег `<audio>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--audio-)
 
-* [Тег address](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--adress)
+* [Тег `<address>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--adress)
 
-* [Тег object](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3-object)
+* [Тег `<object>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3-object)
 
 * [Тег `<dialog>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3---dialog-)
+
+*[Тег `<a>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3----a---%D0%B8-%D1%8F%D0%BA%D0%BE%D1%80%D1%8F)
