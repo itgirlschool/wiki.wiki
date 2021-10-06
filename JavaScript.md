@@ -158,3 +158,7 @@
 [Событийный цикл](https://github.com/itgirlschool/wiki/wiki/%D0%A1%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B9%D0%BD%D1%8B%D0%B9-%D1%86%D0%B8%D0%BA%D0%BB)
 
 [Error](https://github.com/itgirlschool/wiki/wiki/Error)
+
+[Таблица символов эмодзи](https://github.com/itgirlschool/wiki/wiki/Таблица-символов-эмодзи)
+
+[Разница между let, var и const](https://github.com/itgirlschool/wiki/wiki/Разница-между-let,-var-и-const)
