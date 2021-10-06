@@ -15,7 +15,7 @@ console.log(i) // 3
   console.log(finalPrice) // 150
 return discounted
 }
-
+```
 С let выдает ошибку
 ```html
 function discountPrices (prices, discount) {
@@ -52,7 +52,7 @@ return discounted
 }
 ```
 
-Пример с var
+Пример с let
 ```html
 function discountPrices (prices, discount) {
   console.log(discounted) // ❌ ReferenceError
