@@ -10,6 +10,8 @@
 
 [React библиотеки для стилизации](https://github.com/itgirlschool/wiki/wiki/React-библиотеки-для-стилизации)
 
+[Изменение контекста из вложенного компонента](https://github.com/itgirlschool/wiki/wiki/Изменение-контекста-из-вложенного-компонента)
+
 [Использование Font Awesome 5 с React](https://github.com/itgirlschool/wiki/wiki/_new)
 
 [Использование хука useEffect на примере](https://github.com/itgirlschool/wiki/wiki/Использование-хука-useEffect-на-примере)
