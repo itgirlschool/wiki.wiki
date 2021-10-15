@@ -26,6 +26,8 @@
 
 [Списки и ключи](https://github.com/itgirlschool/wiki/wiki/Списки_и_ключи)
 
+[Сущности Mobx](https://github.com/itgirlschool/wiki/wiki/Сущности-Mobx)
+
 [Условный рендеринг](https://github.com/itgirlschool/wiki/wiki/Условный-рендеринг)
 
 [Формы в React](https://github.com/itgirlschool/wiki/wiki/%D0%A4%D0%BE%D1%80%D0%BC%D1%8B)
