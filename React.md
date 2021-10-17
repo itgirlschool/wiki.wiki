@@ -59,3 +59,5 @@
 [Правила хуков](https://github.com/itgirlschool/wiki/wiki/Правила_хуков)
 
 [useReducer](https://github.com/itgirlschool/wiki/wiki/useReducer)
+
+[Какой менеджер состояний выбрать для React](https://github.com/itgirlschool/wiki/wiki/Какой-менеджер-состояний-выбрать-для-React%3F)
