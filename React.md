@@ -63,3 +63,5 @@
 [Какой менеджер состояний выбрать для React](https://github.com/itgirlschool/wiki/wiki/Какой-менеджер-состояний-выбрать-для-React%3F)
 
 [Фрагменты](https://github.com/itgirlschool/wiki/wiki/Фрагменты)
+
+[Статическая типизация](https://github.com/itgirlschool/wiki/wiki/Статическая-типизация)
