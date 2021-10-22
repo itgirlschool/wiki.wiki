@@ -63,19 +63,19 @@ function getBase64Image(img, sizeRatio, type, quality) {
     // if we've got some other image type
     else type = 'image/png';
     if (!quality) quality = 1;
-    var canvas = document.createElement("canvas");
+    let canvas = document.createElement("canvas");
     // if our image file is too large, then reduce its size
     canvas.width = (sizeRatio > 1) ? (img.width / sizeRatio) : img.width;
     canvas.height = (sizeRatio > 1) ? (img.height / sizeRatio) : img.height;
-    var ctx = canvas.getContext("2d");
+    let ctx = canvas.getContext("2d");
     ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
     // if we already tried to reduce its size but it still failing, then reduce the jpeg quality
-    var dataURL = canvas.toDataURL(type, quality);
+    let dataURL = canvas.toDataURL(type, quality);
     return dataURL;
 }
 
 function fetchimage() {
-    var dataImage = localStorage.getItem('imgData');
+    let dataImage = localStorage.getItem('imgData');
     img.src = dataImage;
 }
 
