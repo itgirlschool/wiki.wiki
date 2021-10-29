@@ -133,11 +133,229 @@ blockquote::after {
 
 > Хотя это здорово и все такое, стоит отметить, что мы могли бы использовать псевдоэлемент ::marker, который разработан специально для стилизации маркеров списка и, вероятно, в долгосрочной перспективе это лучший способ.
 
+# Стилизация анимированного переключателя
+Один из самых изящных приемов стилизации форм - это создание переключателя из стандартного флажка HTML.
+<pre><code>.container {
+  background: #212221;
+  background: linear-gradient(to right, #FA8072, #7FFFD4);
+  border-radius: 50px;
+  height: 40px;
+  position: relative;
+  width: 75px;    
+}</code></pre>
 
-> Позже дополнится **Стилизация анимированного переключателя**
-**Создание градиентных рамок**
-**Наложение градиента**
-**Стилизация радиокнопок**
+![ba7](https://i.pinimg.com/originals/f4/17/dd/f417dd31cf65115fbdc97b5d4be89c4c.jpg)
+
+Мы собираемся «скрыть» внешний вид флажка по умолчанию, чтобы он занимал все пространство. Мы делаем это следующим образом:
+- меняем положение на абсолютное,
+- установим видимость на none, 
+- установим ширину и высоту на 100%.
+
+<pre><code>input {
+  -webkit-appearance: none; /* Safari */
+  cursor: pointer; 
+  height: 100%;
+  position: absolute;
+  width: 100%;
+}</code></pre>
+
+![ba8](https://i.pinimg.com/originals/1e/10/4f/1e104fd73f93f537855fcc3f35fb14dc.jpg)
+
+Затем с помощью псевдоэлемента before приводим в нужный нам вид. 
+
+<pre><code>input::before {
+  background: #fff;
+  border-radius: 50px;
+  content: "";
+  height: 70%;
+  position: absolute;
+  top: 50%;
+  transform: translate(2px, -60%); /* Move styling to the center of the element */
+  width: 85%;
+}</code></pre>
+
+Кнопку переключения мы делаем с помощью after. При этом она также имеет градиент и перемещается в центр input с помощью transform.
+
+<pre><code>input::after {
+  background: linear-gradient(to right, #7FFFD4, #6A5ACD);
+  border-radius: 50px;
+  content: "";
+  height: 25px;
+  opacity: 0.6;
+  position: absolute;
+  top: 50%;
+  transform: translate(2px, -60%);
+  transition: all .4s;
+  width: 25px;
+}</code></pre>
+
+![ba9](https://i.pinimg.com/originals/28/b2/fc/28b2fc1e8aaf9a9c5a263138c33d16f9.jpg)
+
+Оставить код в таком состоянии мы не можем, потому что кнопка не срабатывает. Поэтому для состояния checked добавим передвижение с помощью transform.
+
+<pre><code>input:checked::after {
+  opacity: 1;
+  transform: translate(160%, -60%);
+}</code></pre>
+
+![ba10](https://i.pinimg.com/originals/39/cd/b0/39cdb09577bc944ab173d9a9947e77b3.jpg)
+
+# Создание градиентных рамок
+Мы можем украсить изображения рамками, чтобы они выделялись или лучше вписывались в дизайн с помощью градиента.
+
+<pre><code>figure {
+  margin: 0;
+  padding: 10px;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.gradient-border {
+  width: 50%;
+  position: relative;
+  margin: 0 auto;
+}
+
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background-image: linear-gradient(#FA8072, #7FFFD4);
+}</code></pre>
+
+![ba11](https://i.pinimg.com/originals/9b/1a/b4/9b1ab4c00d757cc7f225ef784607f704.jpg)
+
+Основная идея - создать градиент по изображению и использовать свойство CSS z-index с отрицательным значением. Отрицательное значение вытягивает градиент под изображением в порядке наложения. Это означает, что изображение всегда отображается сверху, если градиент имеет отрицательный z-индекс.
+
+# Наложение градиента
+Похожим способом можно сделать градиент поверх изображения, чтобы добавить изображению текстуры и глубины. Или, возможно, его можно использовать для осветления или затемнения изображения, если поверх него есть текст, который требует дополнительного контраста для удобства чтения.
+Добавляем тегу figure, который содержит изображение, градиент с помощью псевдоэлемента before.
+<pre><code>.container {
+  margin: 0 auto;
+  position: relative;
+  width: 70%;
+}
+
+figure {
+  width: 100%;
+}
+
+figure img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+figure::before {
+  background-image: linear-gradient(to top right, #1a1a1a, transparent);
+  content: "";
+  height: 100%;
+  position: absolute;
+  width: 100%;
+}
+figcaption {
+  margin: 0;
+  font-weight: bold;
+  font-size: 3em;
+  position: absolute;
+  bottom: 0.7em;
+  color: #ffffff;
+}</code></pre>
+
+![ba12](https://i.pinimg.com/originals/a9/57/c9/a957c9c439f3c40ed272bdc89b700661.jpg)
+
+Здесь нет z-index, потому что градиент можно накладывать поверх изображения. Мы также добавили прозрачность в фоновый градиент, чтобы изображение было видно сквозь градиент.
+
+# Стилизация радиокнопок
+Большинство, если не все, из нас пытаются настроить стили HTML-переключателей по умолчанию, и это обычно достигается с помощью :: before и :: after, как мы делали с флажком ранее.
+Для начала надо задать базовые стили для того, чтобы поставить кнопки в примере в центр, стилизовать форму и две input кнопки.
+<pre><code>.flex-center {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+}
+
+.form {
+  background: #ccc;
+  height: 100vh;
+  width: 100%;
+}
+
+.form-row {
+  background: #fff;
+  border-radius: 50px;
+  height: 40px;
+  margin: 10px;
+  overflow: hidden;
+  position: relative;
+  width: 150px;
+}</code></pre>
+
+Теперь убираем стандартную детализацию.
+
+<pre><code>.form-input {
+  -webkit-appearance: none; /* Safari */
+  appearance: none;
+}</code></pre>
+
+Далее с помощью before регулируем цвет фона кнопки.
+
+<pre><code>.form-input::before {
+  content: '';
+  cursor: pointer;
+  height: 100%;
+  left: 0;
+  position: absolute;
+  top: 0;
+  width: 100%;
+}
+
+.form-input:checked::before {
+  background: #FFD700;
+}</code></pre>
+
+Нам все еще нужно сгладить некоторые вещи, используя :: after. В частности, когда переключатель установлен, мы хотим изменить цвет круглого кольца на белый, потому что в его текущем состоянии кольца синие.
+
+<pre><code>.form-input::after {
+  content: '';
+  cursor: pointer;
+  height: 15px;
+  border-radius: 50px;
+  border: 4px solid #21209c;
+  left: 10%;
+  position: absolute;
+  top: 50%;
+  transform: translate(0, -50%);
+  width: 15px;
+}
+
+.form-input:checked::after {
+  border: 4px solid #ffffff;
+}</code></pre>
+
+Изменим метку формы напрямую, чтобы добавить цвет, и когда поле ввода формы отмечено, мы меняем этот цвет на что-то видимое.
+
+<pre><code>.form-label {
+  color: #21209c;
+  font-size: 1.1rem;
+  margin-left: 10px;
+  z-index: 1;
+  /*position: absolute; альтернативное решение*/
+}
+
+.form-input:checked ~ .form-label {
+  color: #000000;
+}</code></pre>
+
+![ba13](https://i.pinimg.com/originals/39/aa/0e/39aa0e4a5468094dd2037f85d5ace9d4.jpg)
 
 ## Примечание
 Использованные источники
