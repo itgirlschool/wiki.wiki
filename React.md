@@ -65,3 +65,5 @@
 [Фрагменты](https://github.com/itgirlschool/wiki/wiki/Фрагменты)
 
 [Статическая типизация](https://github.com/itgirlschool/wiki/wiki/Статическая-типизация)
+
+[Проверка типов с помощью PropTypes](https://github.com/itgirlschool/wiki/wiki/%D0%9F%D1%80%D0%BE%D0%B2%D0%B5%D1%80%D0%BA%D0%B0-%D1%82%D0%B8%D0%BF%D0%BE%D0%B2-%D1%81-%D0%BF%D0%BE%D0%BC%D0%BE%D1%89%D1%8C%D1%8E-PropTypes)
