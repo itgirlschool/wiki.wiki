@@ -6,6 +6,8 @@
 
 [Популярные библиотеки JS](https://github.com/itgirlschool/wiki/wiki/Популярные-библиотеки-JS)
 
+[Библиотека jQuery](https://github.com/itgirlschool/wiki/wiki/%D0%B1%D0%B8%D0%B1%D0%BB%D0%B8%D0%BE%D1%82%D0%B5%D0%BA%D0%B0-jQuery)
+
 [Типы данных в Java Script](https://github.com/itgirlschool/wiki/blob/main/%D0%A2%D0%B8%D0%BF%D1%8B%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85%20%D0%B2%20Java%20Script.md)
 
 [Имена переменных В JavaScript](https://github.com/itgirlschool/wiki/wiki/%D0%98%D0%BC%D0%B5%D0%BD%D0%B0-%D0%BF%D0%B5%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%BD%D1%8B%D1%85-%D0%92-JavaScript)
