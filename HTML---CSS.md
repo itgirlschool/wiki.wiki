@@ -88,8 +88,11 @@
 
 * [Тег `<dialog>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3---dialog-)
 
- * [Тег `<a>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3----a---%D0%B8-%D1%8F%D0%BA%D0%BE%D1%80%D1%8F)
+* [Тег `<a>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3----a---%D0%B8-%D1%8F%D0%BA%D0%BE%D1%80%D1%8F)
 
 * [CSS правило.](https://github.com/itgirlschool/wiki/wiki/CSS-%D0%BF%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE.)
 
 * [Тег `<input>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3--input-)
+
+* [Углубленный взгляд на свойства `object-fit` и `background-size` в CSS](https://github.com/itgirlschool/wiki/wiki/Углубленный-взгляд-на-свойства-object-fit-и-background-size-в-CSS)
+
