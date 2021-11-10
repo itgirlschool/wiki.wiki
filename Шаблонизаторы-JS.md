@@ -52,6 +52,8 @@ Nunjucks - это богатый и мощный язык шаблонов с н
 ```
 Данное представление выводит список объектов в виде таблицы. Рядом с каждый объектом определена ссылка на редактирования объекта и кнопка для удаления объекта. Над таблицей определена ссылка на добавление новых объектов.
 
+![index](https://github.com/itgirlschool/wiki/blob/main/pictures/index.png)
+
 **create.hbs:**
 ```html
 <!DOCTYPE html>
@@ -75,6 +77,8 @@ Nunjucks - это богатый и мощный язык шаблонов с н
 <html>
 ```
 Форма для создания нового объекта.
+
+![create](https://github.com/itgirlschool/wiki/blob/main/pictures/create.png)
 
 **edit.hbs:**
 ```html
@@ -100,3 +104,5 @@ Nunjucks - это богатый и мощный язык шаблонов с н
 <html>
 ```
 Форма для редактирования объекта.
+
+![create](https://github.com/itgirlschool/wiki/blob/main/pictures/edit.png)
