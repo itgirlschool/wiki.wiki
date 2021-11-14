@@ -96,3 +96,5 @@
 
 * [Углубленный взгляд на свойства `object-fit` и `background-size` в CSS](https://github.com/itgirlschool/wiki/wiki/Углубленный-взгляд-на-свойства-object-fit-и-background-size-в-CSS)
 
+* [hsl](https://github.com/itgirlschool/wiki/wiki/hsl)
+
