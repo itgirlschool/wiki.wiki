@@ -98,3 +98,5 @@
 
 * [hsl](https://github.com/itgirlschool/wiki/wiki/hsl)
 
+* [Свойство `border style`](https://github.com/itgirlschool/wiki/wiki/%D0%A1%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%60border-style%60)
+
