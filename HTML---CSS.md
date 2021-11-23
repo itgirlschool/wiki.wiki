@@ -101,3 +101,5 @@
 * [Свойство `border style`](https://github.com/itgirlschool/wiki/wiki/%D0%A1%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%60border-style%60)
 
 * [Упрощаем стили форм с помощью `accent-color`](https://github.com/itgirlschool/wiki/wiki/Упрощаем-стили-форм-с-помощью-accent-color)
+
+* [Свойство `cursor`](https://github.com/itgirlschool/wiki/wiki/%D0%A1%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%BE-cursor.)
