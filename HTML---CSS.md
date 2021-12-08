@@ -107,3 +107,5 @@
 * [ `margin`](https://github.com/itgirlschool/wiki/wiki/margin)
 
 * [Мир CCS Transform](https://github.com/itgirlschool/wiki/wiki/Мир-CCS-Transform)
+
+* [Shadow DOM (Теневой DOM)](https://github.com/itgirlschool/wiki/wiki/Shadow-DOM-(Теневой-DOM))
