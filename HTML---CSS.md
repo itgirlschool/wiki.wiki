@@ -109,3 +109,5 @@
 * [Мир CCS Transform](https://github.com/itgirlschool/wiki/wiki/Мир-CCS-Transform)
 
 * [Shadow DOM (Теневой DOM)](https://github.com/itgirlschool/wiki/wiki/Shadow-DOM-(Теневой-DOM))
+
+* [Тег  `<textarea>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3---textarea-)
