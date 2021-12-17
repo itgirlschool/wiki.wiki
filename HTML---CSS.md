@@ -112,4 +112,4 @@
 
 * [Тег  `<textarea>`](https://github.com/itgirlschool/wiki/wiki/%D0%A2%D0%B5%D0%B3---textarea-)
 
-* [Свойство `clip-path`](https://github.com/itgirlschool/wiki/wiki/Понимание-Clip-Path-CSS)
+* [Понимание `clip-path` CSS](https://github.com/itgirlschool/wiki/wiki/Понимание-Clip-Path-CSS)
