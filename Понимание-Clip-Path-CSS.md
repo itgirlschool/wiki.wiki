@@ -108,10 +108,132 @@
 ![cp10](https://ishadeed.com/assets/clip-path/path-1.png)
 
 
-> Будет дополнено...
-> # Примеры использования
-> <pre><code></code></pre>
-> ![cp]()
+# Примеры использования
+## Эффект наклона
+Часто применяется на сайтах для создания интересного дизайна.
+
+![cp11](https://ishadeed.com/assets/clip-path/use-case-1.png)
+
+Такого эффекта можно достичь с помощью значения polygon().
+
+<pre><code>.section {
+  clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+}</code></pre>
+
+В некоторых случаях может быть неудобно настраивать 8 чисел для значения полигона. По этой причине у меня есть для вас небольшая хитрость, которая заключается в том, чтобы при создании нужной нам фигуры использовать возможности браузера. Во-первых, нам нужно добавить следующее: 
+
+<pre><code>.section {
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+}</code></pre>
+
+Далее в консоли разработчика с помощью маленького элемента полигона можно настроить наклон прямо в браузере. 
+
+![cp12](https://ishadeed.com/assets/clip-path/use-case-1-1.png)
+
+## Появление элемента при прокрутке
+Это можно настроить с помощью значения inset().
+
+![cp13](https://ishadeed.com/assets/clip-path/how-inset-works.png)
+
+Обратите внимание, как голубой прямоугольник может быть полностью невидимым, если применить inset(50%). Да, значение, которое делает его невидимым, составляет 50%, потому что мы применяем вставку с четырех сторон. Другими словами, вставка наносится от края к центру прямоугольника
+
+На рисунке ниже inset используется для отображения изображений во время прокрутки пользователем.
+
+![cp14](https://ishadeed.com/assets/clip-path/use-case-2.png)
+
+Приведенный ниже код javascript добавляет класс is-visible к каждому изображению, находящемуся в окне просмотра. При этом мы можем показать изображение с помощью прокрутки.
+
+<pre><code>const images = document.querySelectorAll("img");
+
+function check(entries) {
+  entries.map((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}
+
+const observer = new IntersectionObserver(check);
+images.forEach((image) => observer.observe(image));</code></pre>
+
+<pre><code>img {
+  clip-path: inset(50%);
+  transition: 1.2s ease-in;
+}
+
+img.is-visible {
+  clip-path: inset(0);
+}</code></pre>
+
+[Demo](https://codepen.io/shadeed/pen/mdrvKEz)
+
+Также мы можем контролировать направление перехода раскрытия. Для этого нам нужно использовать только одно значение с четырех сторон. Например, если мы хотим перейти сверху вниз, нижнее значение должно быть изменено со 100% на 0. Вот наглядное изображение, которое объясняет это.
+
+![cp15](https://ishadeed.com/assets/clip-path/inset-directions-1.png)
+
+[Demo](https://codepen.io/shadeed/pen/WNGPKPM)
+
+## Hover и анимации
+Возможности создания эффектов наведения и анимации с помощью clip-path безграничны. Рассмотрим следующий пример. На элементы нужно добавить эффект наведения, который расплывается с заданной позиции. В этом случае давайте использовать значение circle().
+
+![cp16](https://ishadeed.com/assets/clip-path/use-case-3.png)
+
+Чтобы сделать его проще и удобнее в обслуживании, давайте использовать переменные CSS. Таким образом, мы не будем дублировать весь путь клипа. Мы изменим только необходимые переменные CSS.
+
+ <pre><code>:root {
+  --pos: left center;
+  --size: 0;
+}
+
+.stats__item:before {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #7777e9;
+  clip-path: circle(var(--size) at var(--pos));
+  transition: 0.4s linear;
+}
+
+.stats__item:hover:before {
+  --size: 300px;
+}</code></pre>
+
+[Demo](https://codepen.io/shadeed/pen/WNGPKPM)
+
+Также можно сделать эффект ряби. 
+
+![cp17](https://ishadeed.com/assets/clip-path/use-case-4.png)
+
+<pre><code>.button {
+  position: relative;
+}
+
+.button span {
+  position: relative;
+  z-index: 1;
+}
+
+.button:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #fff;
+  opacity: 0.1;
+  clip-path: circle(0 at center);
+  transition: 0.3s ease-out;
+}
+
+.button:hover:before {
+  clip-path: circle(100px at center);
+}</code></pre>
+
+[Demo](https://codepen.io/shadeed/pen/LYRaNwg)
 
 ## Примечание
 Использованные источники
